@@ -1,6 +1,6 @@
 Every event have it's own set with allowed cars. Let's take event "Collateral Damage" as example:
 
-PIC1
+![Collateral Damage event example](https://github.com/VladManyanov/NFSMW2012ModdingTools/blob/main/pics/event_example.png)
 
 Each event entry consists of EventId, Cars array, and PartUnlockIds array. Meanwhile, every Car entry contains CarId, Unknown Array #1, Part Unlock Type Index, "The FF Array", Parts Amount Id and Difficulty Id. Note that all values on JSON file is presented as HEX strings without any Integer representation, it's done to ensure that the original file byte structure will be identical.
 
