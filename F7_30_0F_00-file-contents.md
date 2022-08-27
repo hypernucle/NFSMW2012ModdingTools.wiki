@@ -2,6 +2,8 @@ Every event have it's own set with allowed cars.
 
 Each event entry consists of EventId, Cars array, and PartUnlockIds array. Meanwhile, every Car entry contains CarId, Unknown Array #1, Part Unlock Type Index, "The FF Array", Parts Amount Id and Difficulty Id. Note that all values on JSON file is presented as HEX strings without any Integer representation, it's done to ensure that the original file byte structure will be identical.
 
+**EasyDrive UI limit notice**: Game will display only 8 various events, and when there is more than 8 - some of event positions will be overlapped by other events. For now the only solution to have more than 8 events - is to use World Map, where all your events should be displayed.
+
 Event ID list: https://github.com/VladManyanov/NFSMW2012ModdingTools/blob/main/docs/EventIDs.txt
 
 Modification Parts ID list: https://github.com/VladManyanov/NFSMW2012ModdingTools/blob/main/docs/PartsIDs.txt
